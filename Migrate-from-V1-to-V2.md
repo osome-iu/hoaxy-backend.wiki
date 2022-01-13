@@ -1,6 +1,8 @@
-I have been recently working to update Hoaxy backend to comply with new Twitter API version 2, below I will mention repo I worked on and the files that's been changed and Twitter endpoints and references.
+## I have been recently working to update Hoaxy backend to comply with new Twitter API version 2, below I will mention repo I worked on and the files that's been changed and Twitter endpoints and references.
 
-# Twitter websites and documentations explains the migrate from V1 to V2:
+### The repo name I used to do the changes is "update-twitter-API-to-v2" you could checkout to this repo and continue the work.
+
+## Twitter websites and documentations explains the migrate from V1 to V2:
 
 1. This link shows the difference of JSON response between V1 and V2. https://developer.twitter.com/en/docs/twitter-api/migrate/data-formats/standard-v1-1-to-v2
 
