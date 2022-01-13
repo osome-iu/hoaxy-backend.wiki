@@ -14,7 +14,7 @@ I have been recently working to update Hoaxy backend to comply with new Twitter 
 
 1. The file __init__.py, go to **hoaxy-backend\hoaxy\utils\**. I changed the method that add the rules to the filter stream, in hoaxy case these rules are sites we filter the tweets by the url of these sites. The method name is "def get_track_keywords(site_tuples)".
 
-2. The file stream.py, got to **hoaxy-backend\hoaxy\sns\twitter\ I have updated the API authentication method "The old version we had to use the API key and secret key to authenticate, with new version twitter provided a bearer token that can be passed as a header with the http call. I have added three method to manage the rules which are the parameters for filtering the tweets:
+2. The file stream.py, got to **hoaxy-backend\hoaxy\sns\twitter\** I have updated the API authentication method "The old version we had to use the API key and secret key to authenticate, with new version twitter provided a bearer token that can be passed as a header with the http call. I have added three method to manage the rules which are the parameters for filtering the tweets:
 a. def get_rules(self)
 b. add_rules_util(self)
 c. def add_rules(self)
@@ -134,5 +134,9 @@ I have updated the stream method to comply with the new endpoints and authentica
 3. The file cond.yaml, under the backend config I added the parameters we need in hoaxy, find below:
 output_fields: 'attachments,author_id,created_at,entities,in_reply_to_user_id&expansions=author_id,referenced_tweets.id.author_id&user.fields=public_metrics,entities'
 these are all the parameters we use in hoaxy that we pass with the https call of twitter.
+the same file has the twitter API keys and bearer token "Twitter API keys are used to generate bearer token, that all what we need to authenticate.
 
-4. 
+4. The file parser.py, go to **hoaxy-backend\hoaxy\sns\twitter\**. This file derive the fields and parse, it calls the JSON object of the twitter since the structure of version one is completely different from the version two I have updated all the lines that has access to the JSON object to comply with V2. An exmple the old version looks like this: 
+**tweet_raw_id = int(jd['id'])** when I want to get the tweet id
+while in the new version the structure is different if we keep the above line it is gonna throw an error or doesn't read it 
+this **tweet_raw_id = int(jd['data']['id'])** this comply with V2. Each line has such a json code has been updated.
