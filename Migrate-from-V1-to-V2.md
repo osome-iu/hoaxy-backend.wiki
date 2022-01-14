@@ -142,3 +142,211 @@ the same file has the twitter API keys and bearer token "Twitter API keys are us
 **tweet_raw_id = int(jd['id'])** when I want to get the tweet id
 while in the new version the structure is different if we keep the above line it is gonna throw an error or doesn't read it 
 this **tweet_raw_id = int(jd['data']['id'])** this comply with V2. Each line has such a json code has been updated.
+
+5. The file sns.py, go to **hoaxy-backend\hoaxy\commands\** updated the if condition of the load-tweet method to match the new JSON.
+
+## Below find the differences between V2 JSON and V1 JSON, V2 fields in the below JSON are the fields we need at Hoaxy.
+### This is V1 JSON:
+[
+    {
+        "created_at": "Thu Nov 11 20:29:55 +0000 2021",
+        "id": 1458894779853553667,
+        "id_str": "1458894779853553667",
+        "text": "RT @RaheemKassam: YouTube Hides the 'Dislike' Counter in Obvious Attempt to Shield Biden Regime. https://t.co/UBsL8DHh9J",
+        "truncated": false,
+        "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "user_mentions": [
+                {
+                    "screen_name": "RaheemKassam",
+                    "name": "Raheem J. Kassam",
+                    "id": 125128723,
+                    "id_str": "125128723",
+                    "indices": [
+                        3,
+                        16
+                    ]
+                }
+            ],
+            "urls": [
+                {
+                    "url": "https://t.co/UBsL8DHh9J",
+                    "expanded_url": "https://thenationalpulse.com/news/youtube-hides-the-dislike-counter-in-obvious-attempt-to-shield-biden-regime/",
+                    "display_url": "thenationalpulse.com/news/youtube-h…",
+                    "indices": [
+                        97,
+                        120
+                    ]
+                }
+            ]
+        },
+        "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+        "in_reply_to_status_id": null,
+        "in_reply_to_status_id_str": null,
+        "in_reply_to_user_id": null,
+        "in_reply_to_user_id_str": null,
+        "in_reply_to_screen_name": null,
+        "user": {
+            "id": 1158306431763910656,
+            "id_str": "1158306431763910656",
+            "name": "Shava",
+            "screen_name": "Shava09021022",
+            "location": "",
+            "description": "",
+            "url": null,
+            "entities": {
+                "description": {
+                    "urls": []
+                }
+            },
+            "protected": false,
+            "followers_count": 87,
+            "friends_count": 243,
+            "listed_count": 0,
+            "created_at": "Mon Aug 05 09:19:08 +0000 2019",
+            "favourites_count": 53278,
+            "utc_offset": null,
+            "time_zone": null,
+            "geo_enabled": false,
+            "verified": false,
+            "statuses_count": 10905,
+            "lang": null,
+            "contributors_enabled": false,
+            "is_translator": false,
+            "is_translation_enabled": false,
+            "profile_background_color": "F5F8FA",
+            "profile_background_image_url": null,
+            "profile_background_image_url_https": null,
+            "profile_background_tile": false,
+            "profile_image_url": "http://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+            "profile_image_url_https": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+            "profile_link_color": "1DA1F2",
+            "profile_sidebar_border_color": "C0DEED",
+            "profile_sidebar_fill_color": "DDEEF6",
+            "profile_text_color": "333333",
+            "profile_use_background_image": true,
+            "has_extended_profile": false,
+            "default_profile": true,
+            "default_profile_image": true,
+            "following": false,
+            "follow_request_sent": false,
+            "notifications": false,
+            "translator_type": "none",
+            "withheld_in_countries": []
+        },
+        "geo": null,
+        "coordinates": null,
+        "place": null,
+        "contributors": null,
+        "retweeted_status": {
+            "created_at": "Thu Nov 11 19:51:19 +0000 2021",
+            "id": 1458885069255458817,
+            "id_str": "1458885069255458817",
+            "text": "YouTube Hides the 'Dislike' Counter in Obvious Attempt to Shield Biden Regime. https://t.co/UBsL8DHh9J",
+            "truncated": false,
+            "entities": {
+                "hashtags": [],
+                "symbols": [],
+                "user_mentions": [],
+                "urls": [
+                    {
+                        "url": "https://t.co/UBsL8DHh9J",
+                        "expanded_url": "https://thenationalpulse.com/news/youtube-hides-the-dislike-counter-in-obvious-attempt-to-shield-biden-regime/",
+                        "display_url": "thenationalpulse.com/news/youtube-h…",
+                        "indices": [
+                            79,
+                            102
+                        ]
+                    }
+                ]
+            },
+            "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+            "in_reply_to_status_id": null,
+            "in_reply_to_status_id_str": null,
+            "in_reply_to_user_id": null,
+            "in_reply_to_user_id_str": null,
+            "in_reply_to_screen_name": null,
+            "user": {
+                "id": 125128723,
+                "id_str": "125128723",
+                "name": "Raheem J. Kassam",
+                "screen_name": "RaheemKassam",
+                "location": "United States",
+                "description": "Editor-in-Chief of The National Pulse, Co-Founder of the War Room.",
+                "url": "https://t.co/LpOtRDZKnK",
+                "entities": {
+                    "url": {
+                        "urls": [
+                            {
+                                "url": "https://t.co/LpOtRDZKnK",
+                                "expanded_url": "https://www.gettr.com/user/raheemkassam",
+                                "display_url": "gettr.com/user/raheemkas…",
+                                "indices": [
+                                    0,
+                                    23
+                                ]
+                            }
+                        ]
+                    },
+                    "description": {
+                        "urls": []
+                    }
+                },
+                "protected": false,
+                "followers_count": 375551,
+                "friends_count": 2378,
+                "listed_count": 2150,
+                "created_at": "Sun Mar 21 19:58:27 +0000 2010",
+                "favourites_count": 34286,
+                "utc_offset": null,
+                "time_zone": null,
+                "geo_enabled": true,
+                "verified": true,
+                "statuses_count": 38434,
+                "lang": null,
+                "contributors_enabled": false,
+                "is_translator": false,
+                "is_translation_enabled": false,
+                "profile_background_color": "003D61",
+                "profile_background_image_url": "http://abs.twimg.com/images/themes/theme15/bg.png",
+                "profile_background_image_url_https": "https://abs.twimg.com/images/themes/theme15/bg.png",
+                "profile_background_tile": false,
+                "profile_image_url": "http://pbs.twimg.com/profile_images/1471252408185544712/i7WfrUZP_normal.jpg",
+                "profile_image_url_https": "https://pbs.twimg.com/profile_images/1471252408185544712/i7WfrUZP_normal.jpg",
+                "profile_banner_url": "https://pbs.twimg.com/profile_banners/125128723/1641500124",
+                "profile_link_color": "91D2FA",
+                "profile_sidebar_border_color": "FFFFFF",
+                "profile_sidebar_fill_color": "C0DFEC",
+                "profile_text_color": "333333",
+                "profile_use_background_image": false,
+                "has_extended_profile": true,
+                "default_profile": false,
+                "default_profile_image": false,
+                "following": false,
+                "follow_request_sent": false,
+                "notifications": false,
+                "translator_type": "none",
+                "withheld_in_countries": []
+            },
+            "geo": null,
+            "coordinates": null,
+            "place": null,
+            "contributors": null,
+            "is_quote_status": false,
+            "retweet_count": 424,
+            "favorite_count": 1378,
+            "favorited": false,
+            "retweeted": false,
+            "possibly_sensitive": false,
+            "lang": "en"
+        },
+        "is_quote_status": false,
+        "retweet_count": 424,
+        "favorite_count": 0,
+        "favorited": false,
+        "retweeted": false,
+        "possibly_sensitive": false,
+        "lang": "en"
+    }
+]
