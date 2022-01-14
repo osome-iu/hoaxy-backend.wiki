@@ -494,4 +494,4 @@ this **tweet_raw_id = int(jd['data']['id'])** this comply with V2. Each line has
     }
 }
 
-I used postman to test the JSON.
+I used postman to test the endpoint urls of twitter API version one and two.
