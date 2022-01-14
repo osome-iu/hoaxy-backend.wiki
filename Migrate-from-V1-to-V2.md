@@ -496,13 +496,13 @@ this **tweet_raw_id = int(jd['data']['id'])** this comply with V2. Each line has
 
 I used postman to test the endpoint urls of twitter API version one and two.
 
-`**the tech use in hoaxy backend:**`
-`**-rw-r--r--  1 raalazza raalazza  44764205 Jul  2  2020 pylucene-7.7.1-src.tar.gz**`
-`**-rw-r--r--  1 raalazza raalazza   2727761 Jul  3  2020 apache-ivy-2.5.0-bin.tar.gz**`
-`**drwxr-xr-x  8 raalazza raalazza      4096 Jun  9  2021 jdk1.8.0_301**`
-`**drwxr-xr-x  6 raalazza raalazza      4096 Jul 10  2021 apache-ant-1.10.11**`
-`**-rw-r--r--  1 raalazza raalazza   6923559 Jul 13  2021 apache-ant-1.10.11-bin.tar.gz**`
-`**-rwxrwxrwx  1 raalazza raalazza 570853747 Oct 13 12:17 Anaconda3-2021.05-Linux-x86_64.sh**`
-`**-rwxr-xr-x  1 raalazza raalazza 145520298 Oct 13 12:37 jdk-8u301-linux-x64.tar.gz**`
-`**drwxr-xr-x  4 raalazza raalazza      4096 Oct 13 13:03 apache-ivy-2.5.0**`
-`**drwxr-xr-x 12 raalazza raalazza      4096 Oct 13 13:24 pylucene-7.7.1**`
+`the tech use in hoaxy backend:`
+`-rw-r--r--  1 raalazza raalazza  44764205 Jul  2  2020 pylucene-7.7.1-src.tar.gz`
+`-rw-r--r--  1 raalazza raalazza   2727761 Jul  3  2020 apache-ivy-2.5.0-bin.tar.gz`
+`drwxr-xr-x  8 raalazza raalazza      4096 Jun  9  2021 jdk1.8.0_301`
+`drwxr-xr-x  6 raalazza raalazza      4096 Jul 10  2021 apache-ant-1.10.11`
+`-rw-r--r--  1 raalazza raalazza   6923559 Jul 13  2021 apache-ant-1.10.11-bin.tar.gz`
+`-rwxrwxrwx  1 raalazza raalazza 570853747 Oct 13 12:17 Anaconda3-2021.05-Linux-x86_64.sh`
+`-rwxr-xr-x  1 raalazza raalazza 145520298 Oct 13 12:37 jdk-8u301-linux-x64.tar.gz`
+`drwxr-xr-x  4 raalazza raalazza      4096 Oct 13 13:03 apache-ivy-2.5.0`
+`drwxr-xr-x 12 raalazza raalazza      4096 Oct 13 13:24 pylucene-7.7.1`
