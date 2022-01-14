@@ -350,3 +350,146 @@ this **tweet_raw_id = int(jd['data']['id'])** this comply with V2. Each line has
         "lang": "en"
     }
 ]
+
+### The V2 JOSN:
+{
+    "data": {
+        "entities": {
+            "mentions": [
+                {
+                    "start": 3,
+                    "end": 16,
+                    "username": "GeorgePapa19",
+                    "id": "850507814023942144"
+                }
+            ],
+            "annotations": [
+                {
+                    "start": 31,
+                    "end": 33,
+                    "probability": 0.9844,
+                    "type": "Organization",
+                    "normalized_text": "CNN"
+                }
+            ],
+            "urls": [
+                {
+                    "start": 113,
+                    "end": 136,
+                    "url": "https://t.co/wdXjqXbxSx",
+                    "expanded_url": "https://trendingpolitics.com/doctor-stuns-cnn-by-delivering-bad-news-omicron-is-mostly-mild-there-are-no-red-flags-knab/?utm_source=Papa",
+                    "display_url": "trendingpolitics.com/doctor-stuns-c…",
+                    "images": [
+                        {
+                            "url": "https://pbs.twimg.com/news_img/1479063079245733889/eIaDGJcS?format=jpg&name=orig",
+                            "width": 1015,
+                            "height": 521
+                        },
+                        {
+                            "url": "https://pbs.twimg.com/news_img/1479063079245733889/eIaDGJcS?format=jpg&name=150x150",
+                            "width": 150,
+                            "height": 150
+                        }
+                    ],
+                    "status": 200,
+                    "title": "Doctor Stuns CNN by Delivering 'Bad' News: Omicron is 'Mostly Mild,' There are 'No Red Flags'",
+                    "description": "CNN invited on Dr. Salim Abdool Karim, a South African doctor, to discuss the latest medical information on the Omicron variant, which […] More",
+                    "unwound_url": "https://trendingpolitics.com/doctor-stuns-cnn-by-delivering-bad-news-omicron-is-mostly-mild-there-are-no-red-flags-knab/?utm_source=Papa"
+                }
+            ]
+        },
+        "created_at": "2021-12-07T17:32:20.000Z",
+        "id": "1468272175735918597",
+        "text": "RT @GeorgePapa19: Doctor Stuns CNN by Delivering ‘Bad’ News: Omicron is ‘Mostly Mild,’ There are ‘No Red Flags’\n\nhttps://t.co/wdXjqXbxSx",
+        "referenced_tweets": [
+            {
+                "type": "retweeted",
+                "id": "1468270187535241220"
+            }
+        ],
+        "author_id": "1423046188844998658"
+    },
+    "includes": {
+        "users": [
+            {
+                "name": "Tw1tt3rSux",
+                "public_metrics": {
+                    "followers_count": 760,
+                    "following_count": 1161,
+                    "tweet_count": 14714,
+                    "listed_count": 0
+                },
+                "id": "1423046188844998658",
+                "username": "Tw1tt3rSuxx"
+            },
+            {
+                "name": "George Papadopoulos",
+                "public_metrics": {
+                    "followers_count": 817624,
+                    "following_count": 12080,
+                    "tweet_count": 10928,
+                    "listed_count": 1673
+                },
+                "id": "850507814023942144",
+                "entities": {
+                    "url": {
+                        "urls": [
+                            {
+                                "start": 0,
+                                "end": 23,
+                                "url": "https://t.co/0kYQh6QnHI",
+                                "expanded_url": "https://www.amazon.com/Deep-State-Target-Crosshairs-President/dp/1635764939/ref=nodl_",
+                                "display_url": "amazon.com/Deep-State-Tar…"
+                            }
+                        ]
+                    }
+                },
+                "username": "GeorgePapa19"
+            }
+        ],
+        "tweets": [
+            {
+                "entities": {
+                    "annotations": [
+                        {
+                            "start": 13,
+                            "end": 15,
+                            "probability": 0.9834,
+                            "type": "Organization",
+                            "normalized_text": "CNN"
+                        }
+                    ],
+                    "urls": [
+                        {
+                            "start": 95,
+                            "end": 118,
+                            "url": "https://t.co/wdXjqXbxSx",
+                            "expanded_url": "https://trendingpolitics.com/doctor-stuns-cnn-by-delivering-bad-news-omicron-is-mostly-mild-there-are-no-red-flags-knab/?utm_source=Papa",
+                            "display_url": "trendingpolitics.com/doctor-stuns-c…",
+                            "images": [
+                                {
+                                    "url": "https://pbs.twimg.com/news_img/1479063079245733889/eIaDGJcS?format=jpg&name=orig",
+                                    "width": 1015,
+                                    "height": 521
+                                },
+                                {
+                                    "url": "https://pbs.twimg.com/news_img/1479063079245733889/eIaDGJcS?format=jpg&name=150x150",
+                                    "width": 150,
+                                    "height": 150
+                                }
+                            ],
+                            "status": 200,
+                            "title": "Doctor Stuns CNN by Delivering 'Bad' News: Omicron is 'Mostly Mild,' There are 'No Red Flags'",
+                            "description": "CNN invited on Dr. Salim Abdool Karim, a South African doctor, to discuss the latest medical information on the Omicron variant, which […] More",
+                            "unwound_url": "https://trendingpolitics.com/doctor-stuns-cnn-by-delivering-bad-news-omicron-is-mostly-mild-there-are-no-red-flags-knab/?utm_source=Papa"
+                        }
+                    ]
+                },
+                "created_at": "2021-12-07T17:24:26.000Z",
+                "id": "1468270187535241220",
+                "text": "Doctor Stuns CNN by Delivering ‘Bad’ News: Omicron is ‘Mostly Mild,’ There are ‘No Red Flags’\n\nhttps://t.co/wdXjqXbxSx",
+                "author_id": "850507814023942144"
+            }
+        ]
+    }
+}
