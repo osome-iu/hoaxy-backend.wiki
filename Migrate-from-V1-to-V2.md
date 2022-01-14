@@ -508,4 +508,5 @@ I used postman to test the endpoint urls of twitter API version one and two.
 `drwxr-xr-x 12 raalazza raalazza      4096 Oct 13 13:24 pylucene-7.7.1`
 
 
-Node version of the subsystem is 8.0.0
+NPM version of the subsystem is 8.0.0
+Node js version of the subsystem is v16.11.1
