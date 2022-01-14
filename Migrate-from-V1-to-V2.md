@@ -14,7 +14,7 @@
 
 ## Note I didn't delete the old code I have commented it out and add the new code so you can see what is the difference
 
-1. The file __init__.py, go to **hoaxy-backend\hoaxy\utils\** I changed the method that add the rules to the filter stream, in hoaxy case these rules are sites we filter the tweets by the url of these sites. The method name is "def get_track_keywords(site_tuples)".
+1. The file __init__.py, go to *hoaxy-backend\hoaxy\utils\* I changed the method that add the rules to the filter stream, in hoaxy case these rules are sites we filter the tweets by the url of these sites. The method name is "def get_track_keywords(site_tuples)".
 
 2. The file stream.py, got to **hoaxy-backend\hoaxy\sns\twitter\** I have updated the API authentication method "The old version we had to use the API key and secret key to authenticate, with new version twitter provided a bearer token that can be passed as a header with the http call. I have added three method to manage the rules which are the parameters for filtering the tweets:
 a. def get_rules(self)
